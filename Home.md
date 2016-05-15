@@ -1,0 +1,3 @@
+# Linux Evolved: A New Way to Boot Linux on Mac
+
+Linux Evolved allows you to modify an existing Linux installation via a setup script and get it to show up in the Mac boot menu (hold option on boot to see the boot menu). Also, it allows you to use a custom icon or name on the boot menu, without making ANY changes to the Mac OS X system or Mac OS X EFI. Theres no need for rEFIt or rEFInd, which can make your system unbeatable if used incorrectly or on the wrong OS X version. Unless you choose the wrong partition/disk, there is no chance of data loss on either system.
